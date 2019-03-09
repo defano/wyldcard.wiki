@@ -1,3 +1,5 @@
+[Common](#common-properties) | [Buttons](#button-properties) | [Fields](#field-properties) | [Text](#text-properties) | [Menus](#menu-properties) | [Cards](#card-and-background-properties) | [Stack](#stack-properties) | [Window](#window-properties) | [WyldCard](#wyldcard-properties)
+
 A property is a HyperTalk-addressable attribute that determines how an object looks, feels, and reacts to user interaction.
 
 Note that WyldCard treats properties as "first class" containers that can be accessed in whole or by chunk the same way you'd access any other value. HyperCard was not quite so flexible; properties always had to be read using the `get` command and written using the `set` command.
@@ -11,7 +13,7 @@ set the itemDelimiter to "|"
 repeat while the mouseLoc is within the rect of me
 ```
 
-### Common properties
+## Common properties
 
 All WyldCard objects share these properties:
 
@@ -34,7 +36,7 @@ Property      | Description
 `topLeft`     | Returns or sets the top-left coordinate of the part. When set, this property adjusts the part's position on the card but does not affect its `height` or `width`. This property only accepts a _point_ value consisting of a comma-separated _x_ and _y_ coordinate, for example, `"10, 100"`
 `width`       | Returns or sets the width of the part (in pixels). Read only when applied to part types whose size cannot be changed (like cards and background).
 
-#### A note about the `script` property
+#### A note about the script property
 
 In HyperTalk, it's possible to author self-modifying scripts by writing to the `script` property. This was common practice in a few stacks that shipped with HyperCard. However, be aware that if you attempt to reuse self-modifying scripts from these old stacks, you'll likely run into bugs introduced by a nuanced difference in the way this property behaves in WyldCard.
 
@@ -42,7 +44,7 @@ In HyperCard, when setting the value of the `script` property, the HyperCard scr
 
 WyldCard does not modify text put into the `script` property. Scripts originally written to account for HyperCard's pretty printing behavior will function poorly inside WyldCard.
 
-### Button and field properties
+## Button and field properties
 
 In addition to the properties listed above, all button and field parts share these properties:
 
@@ -56,7 +58,7 @@ Property      | Description
 `textStyle`   | Returns or sets the text style attributes of the part. Valid style attributes include `plain`, `bold`, `italic` (plus `strikeThrough`, `underline`, `subscript` and `superscript` when addressing fields). Provide a list to set multiple attributes together (i.e., `set the textStyle of me to "bold, italic"`)
 `visible`     | Returns or sets the visibility of the button (a Boolean value). When invisible, the part is not drawn on the screen and receives no messages from WyldCard. This value can also be accessed using the `hide` and `show` commands.
 
-### Button properties
+## Button properties
 
 Buttons come in a variety of _styles_ which define their look-and-feel. WyldCard supports the following button styles:
 
@@ -84,7 +86,7 @@ Property    | Description
 `iconAlign` | Sets the alignment of the icon relative to the button's label (name), one of: `left`, `right`, `top` or `bottom` (default). Has no effect on buttons that do not have an icon. This property did not exist in HyperCard.
 `showName`  | Returns or sets the visibility of the button's name (a Boolean value). When false, the button is drawn without a name.
 
-### Field properties
+## Field properties
 
 In WyldCard, fields come in four styles. HyperCard provided a specific style of scrollable text field, but in WyldCard, every style of field is scrollable. (Scrolling can be disabled by setting the `scrolling` property to `false`.)
 
@@ -110,7 +112,7 @@ Property        | Description
 `sharedText`    | When `true`, each card in the background shares the same text in the field. When `false`, each card in the background can place a unique value into the field. Has no effect on card fields.
 `wideMargins`   | Returns or sets whether the field is drawn with a wider, 15-pixel margin between its text and border.
 
-#### Text properties
+## Text properties
 
 The properties of text within a field can also be addressed in HyperTalk: A script may get or set the font, size and style of a chunk of text within a field.
 
@@ -127,7 +129,7 @@ set the textStyle of the last word of card field "Some Text" to "bold, italic"
 add 3 to the textSize of the middle line of field 6
 ```
 
-### Menu properties
+## Menu properties
 
 The name, accelerator key (shortcut), disabled state and checkmark of a menu item can be modified in HyperTalk by referring to these properties.
 
@@ -138,7 +140,7 @@ Menu Property   | Description
 `enabled`       | A boolean value representing whether the menu item is enabled (selectable). For example, `set the enabled of menuItem "Back" of menu "Go" to false`. Also available via the `enable` and `disable` commands.
 `checkmark`     | A boolean value indicating whether the menu has a checkmark next to it. For example, `set the checkmark of menuItem "Plain" of menu "Style" to not the checkmark of menuItem "Plain" of menu "Style"`
 
-### Card and background properties
+## Card and background properties
 
 Cards and backgrounds are objects in WyldCard that support these unique properties:
 
@@ -149,7 +151,7 @@ Property     | Description
 `dontSearch` | When true, indicates that fields appearing on this card (or any card sharing this background) will not be searched by the `find` command.
 `showPict`   | A logical value specifying if the card or background picture is visible.
 
-### Stack properties
+## Stack properties
 
 WyldCard stacks support these properties:
 
@@ -158,7 +160,7 @@ Property     | Description
 `cantPeek`   | When true, holding `command`-`option` will not highlight the outline of buttons and fields, and clicking a highlighted part will not open its script editor.
 `resizable`  | Indicates or sets whether the card window can be resized to adjust the dimensions of the stack itself. This property does not exist in HyperCard.
 
-### Window properties
+## Window properties
 
 A window is an addressable object in WyldCard and supports these properties (in addition to the properties common to all objects):
 
@@ -166,7 +168,7 @@ Property     | Description
 -------------|----------------------
 `zoomed`     | Indicates or sets whether the window has been maximized or zoomed (that is, currently displayed in its largest allowable dimensions).
 
-### WyldCard properties
+## WyldCard properties
 
 Some properties apply globally to WyldCard rather than just an individual part. The syntax for setting or getting a global property is similar to part properties. For example:
 
