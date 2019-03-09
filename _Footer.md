@@ -1,0 +1,1 @@
+Licensed under MIT | Copyright &copy; 2019 Matt DeFano
