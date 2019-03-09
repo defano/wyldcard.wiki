@@ -1,6 +1,8 @@
-WyldCard supports a nearly identical set of visual and sound effects as HyperCard.
+[Visual Effects](#visual-effects) | [Sound Effects](#sound-effects) | [Music](#music) | [Speech](#speech)
 
-### Visual Effects
+WyldCard supports a nearly identical set special effects as HyperCard, including the ability to animate card changes and transitions, play music and synthesize speech.
+
+## Visual Effects
 
 WyldCard provides a selection of _visual effects_ that can be applied to card-to-card transitions or when "revealing" changes made by a script.
 
@@ -63,7 +65,7 @@ go next with visual barn door open slowly
 go to card 3 with visual effect iris open to black very fast
 ```
 
-### Sound Effects
+## Sound Effects
 
 WyldCard has three built-in sounds (`harpsichord`, `flute` and `boing`) that can be played either as a simple sound effect or as a sequence of musical notes with the `play` command. Touch-Tone phone sounds can be produced with the `dial` command, and the system alert sound can be emitted with `beep`.
 
@@ -75,7 +77,7 @@ dial "1-800-588-2300"
 beep
 ```
 
-### Music
+## Music
 
 To produce music, use the syntax `play <sound> [tempo <speed>] <musical-expression>` where:
 
@@ -106,7 +108,7 @@ wait until the sound is done
 put "Finally some peace and quiet!"
 ```
 
-### Speech
+## Speech
 
 WyldCard can speak text using one of several pre-installed, English-speaking voices. The syntax for speaking text is `speak <text> [ with { <gender> voice } | { voice <name>} ]` where:
 
