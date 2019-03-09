@@ -1,6 +1,8 @@
 [Chunks](#chunks) | [Operators](#operators) | [Factors](#factors) | [Literals](#constants-and-literals)
 
-An _expression_ is any fragment of HyperTalk that represents or produces a _value_. Literals (`"Hello!"`), constants (`pi`), containers, (`the first line of card field 1`), properties (`the name of me`), operators (`2 + 2`) and functions (`the short date`) are all expressions.
+An _expression_ is any fragment of HyperTalk that represents or produces a _value_. 
+
+Literals (`"Hello!"`), constants (`pi`), containers, (`the first line of card field 1`), properties (`the name of me`), operators (`2 + 2`) and functions (`the short date`) are all expressions.
 
 Some examples of valid expressions include:
 
@@ -15,7 +17,7 @@ not "nonsense" -- syntax error, "nonsense" is not a boolean
 false is not "tr" & "ue" -- true, concatenating 'tr' with 'ue' produces a logical value
 ```
 
-### Chunks
+## Chunks
 
 HyperTalk provides a powerful syntax for addressing just a portion of an expression, called a _chunk_.
 
@@ -53,7 +55,7 @@ put "x" into the second character of the third word of the fourth line of field 
 put the first char of the second word of myContainer into the middle item of the last line of y
 ```
 
-### Operators
+## Operators
 
 An _operator_ is an expression that takes one or two values (called _operands_) and performs some _operation_ on them that yields a new value.
 
@@ -91,7 +93,7 @@ HyperTalk provides this suite of mathematical, logical, and string operators:
 |9           | `and`           | Logical AND for boolean values
 |10 (lowest) | `or`            | Logical OR for boolean values
 
-### Factors
+## Factors
 
 A _factor_ is an expression that refers to a part (like a card, button or field), which WyldCard interprets in whatever way is most meaningful to the context of its usage. Factors have the effect of making HyperTalk feel more like English than a computer programming language. Factors "do what I mean, not what I say."
 
@@ -99,7 +101,7 @@ For example, the `go` command expects to "go" to a navigable destination like a 
 
 This behavior is true of other commands that expect a reference to part as an argument.
 
-#### How factors work in WyldCard
+### How factors work in WyldCard
 
 When a HyperTalk command expects an argument conforming to a specific object type (like a button), it uses this algorithm to determine how to interpret the factor:
 
@@ -109,7 +111,7 @@ When a HyperTalk command expects an argument conforming to a specific object typ
 
 3. Finally, if the previous attempts don't produce a usable argument, then the expression is evaluated, and the result is treated as the argument. For example, when executing the command `hide x`, we find that `x` is neither a grouped expression, nor is it an object literal. HyperTalk then attempts to evaluate `x` as an expression. If a variable called `x` exists, then the value of that variable is treated as the argument to `hide`.
 
-### Constants and literals
+## Constants and literals
 
 The table below lists special values that are treated as _constants_ in the language. These are special _keywords_ in the syntax whose unquoted use always evaluates to the specified value. For example, `put 3 + ten` displays `13` inside the message window.
 
