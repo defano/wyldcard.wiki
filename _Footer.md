@@ -1,1 +1,1 @@
-Licensed under MIT | Copyright &copy; 2019 Matt DeFano
+Copyright &copy; 2019 Matt DeFano, [licensed under MIT](https://opensource.org/licenses/MIT) 
