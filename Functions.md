@@ -2,7 +2,7 @@ A _function_ directs HyperTalk to perform a task that produces some value. There
 
 WyldCard provides a suite of built-in functions plus the ability to script new ones.
 
-### Built-in functions
+## Built-in functions
 
 When invoking a built-in WyldCard function, there are several equivalent syntax forms that can be used:
 
