@@ -1,6 +1,8 @@
-HyperTalk supports simple conditional branching (if-then-else; no concept of switch/case), plus a very flexible syntax for looping.
+[If-Then-Else](#conditional-branching) | [Repeat](#loop-constructs)
 
-### Conditional branching
+HyperTalk supports simple conditional branching (if-then-else; but no concept of switch/case), plus a very flexible syntax for looping.
+
+## Conditional branching
 
 Conditionals have the following syntax:
 
