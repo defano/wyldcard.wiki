@@ -63,17 +63,17 @@ Buttons come in a variety of _styles_ which define their look-and-feel. WyldCard
 Style                                      | Name          | Notes
 -------------------------------------------|---------------|----------------------
 ![Native](images/native.png)           | `native`      | A push button whose style matches that of the current operating system.
-![Classic](doc/images/classic.png)         | `classic`     | A push button drawn in the style of Mac OS Classic.
-![Default](doc/images/default.png)         | `default`     | A Mac OS Classic push button with a heavy outline (this style was used in MacOS Classic to indicate a button that could be selected by pressing enter).
-![Round Rect](doc/images/roundrect.png)    | `round rect`  | HyperCard's original push button style; drawn as a round-rectangle with a drop shadow.
-![Shadow](doc/images/shadow.png)           | `shadow`      | A push button drawn with a drop-shadow decoration.
-![Oval](doc/images/oval.png)               | `oval` | A push button drawn with an oval border.
-![Rectangular](doc/images/rectangular.png) | `rectangular` | A push button drawn with a rectangular border.
-![Transparent](doc/images/transparent.png) | `transparent` | A push button drawn without any decoration or border; can be placed atop of graphics on the card to make any region of the card "clickable"
-![Opaque](doc/images/opaque.png)           | `opaque`      | A rectangular push button drawn without a border.
-![Checkbox](doc/images/checkbox.png)       | `checkbox`    | A checkbox drawn in the style provided by the operating system. When `autohilite` is true and the `family` property is an integer value, then clicking this button will cause the `hilite` of all other buttons in the family to become `false` and the `hilite` of this button to become true.
-![Radio](doc/images/radio.png)             | `radio`       | A radio button drawn in the style provided by the operating system. When `autohilite` is true and the `family` property is an integer value, then clicking this button will cause the `hilite` of all other buttons in the family to become `false` and the `hilite` of this button to become true.
-![Popup](doc/images/menu.png)              | `popup`        | A drop-down (_combo box_) menu drawn in the style provided by the operating system. Each line of the button's contents are rendered as a selectable menu item.
+![Classic](images/classic.png)         | `classic`     | A push button drawn in the style of Mac OS Classic.
+![Default](images/default.png)         | `default`     | A Mac OS Classic push button with a heavy outline (this style was used in MacOS Classic to indicate a button that could be selected by pressing enter).
+![Round Rect](images/roundrect.png)    | `round rect`  | HyperCard's original push button style; drawn as a round-rectangle with a drop shadow.
+![Shadow](images/shadow.png)           | `shadow`      | A push button drawn with a drop-shadow decoration.
+![Oval](images/oval.png)               | `oval` | A push button drawn with an oval border.
+![Rectangular](images/rectangular.png) | `rectangular` | A push button drawn with a rectangular border.
+![Transparent](images/transparent.png) | `transparent` | A push button drawn without any decoration or border; can be placed atop of graphics on the card to make any region of the card "clickable"
+![Opaque](images/opaque.png)           | `opaque`      | A rectangular push button drawn without a border.
+![Checkbox](images/checkbox.png)       | `checkbox`    | A checkbox drawn in the style provided by the operating system. When `autohilite` is true and the `family` property is an integer value, then clicking this button will cause the `hilite` of all other buttons in the family to become `false` and the `hilite` of this button to become true.
+![Radio](images/radio.png)             | `radio`       | A radio button drawn in the style provided by the operating system. When `autohilite` is true and the `family` property is an integer value, then clicking this button will cause the `hilite` of all other buttons in the family to become `false` and the `hilite` of this button to become true.
+![Popup](images/menu.png)              | `popup`        | A drop-down (_combo box_) menu drawn in the style provided by the operating system. Each line of the button's contents are rendered as a selectable menu item.
 
 In addition to the properties common to all parts, a button has these additional unique properties:
 
@@ -90,10 +90,10 @@ In WyldCard, fields come in four styles. HyperCard provided a specific style of 
 
 Style                                            | Name          | Notes
 -------------------------------------------------|---------------|-------------------------
-![Default](doc/images/rectangle-field.png)       | `rectangle`   | An opaque field drawn with a rectangular border (drawn in the style of the operating system).
-![Default](doc/images/shadow-field.png)          | `shadow`      | An opaque field drawn with a drop-shadow border.
-![Opaque](doc/images/opaque-field.png)           | `opaque`      | An opaque field drawn without a border.
-![Transparent](doc/images/transparent-field.png) | `transparent` | A transparent field drawn without a border.
+![Default](images/rectangle-field.png)       | `rectangle`   | An opaque field drawn with a rectangular border (drawn in the style of the operating system).
+![Default](images/shadow-field.png)          | `shadow`      | An opaque field drawn with a drop-shadow border.
+![Opaque](images/opaque-field.png)           | `opaque`      | An opaque field drawn without a border.
+![Transparent](images/transparent-field.png) | `transparent` | A transparent field drawn without a border.
 
 A field has these unique properties:
 
