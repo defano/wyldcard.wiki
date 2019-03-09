@@ -62,7 +62,7 @@ Buttons come in a variety of _styles_ which define their look-and-feel. WyldCard
 
 Style                                      | Name          | Notes
 -------------------------------------------|---------------|----------------------
-![Native](doc/images/native.png)           | `native`      | A push button whose style matches that of the current operating system.
+![Native](images/native.png)           | `native`      | A push button whose style matches that of the current operating system.
 ![Classic](doc/images/classic.png)         | `classic`     | A push button drawn in the style of Mac OS Classic.
 ![Default](doc/images/default.png)         | `default`     | A Mac OS Classic push button with a heavy outline (this style was used in MacOS Classic to indicate a button that could be selected by pressing enter).
 ![Round Rect](doc/images/roundrect.png)    | `round rect`  | HyperCard's original push button style; drawn as a round-rectangle with a drop shadow.
