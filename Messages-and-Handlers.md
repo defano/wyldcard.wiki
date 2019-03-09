@@ -17,7 +17,7 @@ The result of this code is an infinite loop: After displaying the "hello world" 
 
 To send a message to different part, use the `send` command. For example, `send "mouseUp" to background button 1`.
 
-### Message passing order
+## Message passing order
 
 Messages automatically traverse a hierarchy of objects: If a part receives a message and does not have a handler to handle it (or, if its handler invokes the `pass` command), then the message is forwarded to the next part in the sequence.
 
@@ -51,7 +51,7 @@ on create
 end create
 ```
 
-### Message parameters
+## Message parameters
 
 Every message has a name (like `mouseUp`) that identifies which handler should handle it. Messages may also contain arguments.
 
@@ -69,7 +69,7 @@ HyperTalk does not require that the number of message arguments match the number
 
 HyperTalk does not differentiate between handlers that handle the same message but which accept a different number of arguments (known as [overloading](https://en.wikipedia.org/wiki/Function_overloading)). When a script defines two handlers for the same message, only the first handler lexically appearing in the script will ever be used handle the message (subsequent handlers are effectively unreachable).
 
-### Function handlers
+## Function handlers
 
 A function handler is a subroutine scripted by the user that performs some action and optionally returns a value. More accurately, all user-defined functions return a value, but those which do not explicitly call `return` implicitly return `empty`.
 
@@ -112,7 +112,7 @@ function fibonacci sequence, lastValue, thisValue, maxValue
 end fibonacci
 ```
 
-### Messages automatically sent by WyldCard
+## Messages automatically sent by WyldCard
 
 WyldCard automatically sends the following messages to parts as the user interacts with the stack:
 
@@ -152,7 +152,7 @@ WyldCard automatically sends the following messages to parts as the user interac
 
 Parts do not need to implement a handler for every message they might receive. Messages for which no handler exist are simply ignored.
 
-### Multithreading in WyldCard
+## Multithreading in WyldCard
 
 Script execution in HyperCard is essentially single-threaded, but in WyldCard up to eight scripts can execute concurrently. This threading behavior is implicitly managed by WyldCard as there are no constructs in the HyperTalk language to manage threads of execution.
 
