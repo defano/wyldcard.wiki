@@ -1,3 +1,5 @@
+![Hero](images/hero.png)   
+
 WyldCard lets users create and interact with a document called a _stack_. Like a deck of PowerPoint slides, a stack represents a navigable list of _cards_ containing graphics and interactive user interface elements (like buttons and text fields) that are known as _parts_. Each card is comprised of two layers of content: a _background_ layer, which can be shared between cards, and a _foreground_ layer that overlays the background and which is unique to each card.
 
 HyperCard's native programming language is called _HyperTalk_, and programs written in this language are known as _scripts_. Scripts are applied to user interface elements and they describe the actions that should be taken when a user interacts with the part. A script might describe what should happen when a user clicks a button, chooses an item from a menu, or simply moves the mouse across the surface of the card.
