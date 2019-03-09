@@ -1,4 +1,4 @@
-[Message Passing Order](#message-passing-order) | [Parameters](#message-parameters) | [Functions](#function-handlers) | [Messages Sent by WyldCard](#messages-automatically-sent-by-wyldcard) | [Multithreading](#multithreading-in-wyldcard)
+[Message Passing](#message-passing-order) | [Parameters](#message-parameters) | [Functions](#function-handlers) | [Messages Sent by WyldCard](#messages-automatically-sent-by-wyldcard) | [Multithreading](#multithreading-in-wyldcard)
 
 A HyperTalk script is a set of _message handlers_ and _function handlers_ that describe how the part reacts when WyldCard sends a message to it. A message handler traps incoming messages. A function handler is a subroutine that can be invoked by a message handler to compute and return a value.
 
