@@ -1,6 +1,8 @@
+[Sorting Cards](#sorting-cards) | [Sorting Containers](#sorting-the-contents-of-a-container) | [Searching](#searching)
+
 HyperTalk provides a powerful and flexible construct for sorting cards in a stack, or the items or lines in a container.
 
-### Sorting cards
+## Sorting cards
 
 The cards in a stack may be sorted by some expression using the syntax `sort [the] cards [of this stack] by <expression>`. For example:
 
@@ -9,9 +11,13 @@ The cards in a stack may be sorted by some expression using the syntax `sort [th
 sort the cards of this stack by the first card field
 ```
 
-Cards are sorted by evaluating `<expression>` in the context of each card (`<expression>` being `the first card field` in the previous example). For example, if a stack has two cards, the contents of `the first card field` from each card will be compared; if the text of the second card's field is alphabetically before that of first card's, then the two card's will be switch positions. If the sort expression cannot be evaluated on each card (perhaps because one of the two cards has no fields) then the sort fails and no cards change position.
+Cards are sorted by evaluating `<expression>` in the context of each card (`<expression>` being `the first card field` in the previous example). If the sort expression cannot be evaluated on each card (perhaps because one of the two cards has no fields) then the sort fails and no cards change position.
 
-When sorting things, you can specify how HyperTalk should interpret the data it compares. Possible formats are `text` (alphabetical order), `numeric` (numerical order), `dateTime` (interpret values as dates or times and order them chronologically) or `international` (has a special meaning in HyperCard, but is the same as `text` in WyldCard).  
+For example, if a stack has two cards, the contents of `the first card field` from each card will be compared; if the text of the second card's field is alphabetically before that of first card's, then the two card's will be switch positions.
+
+When sorting things, you can specify how HyperTalk should interpret the data it compares. Possible formats are `text` or `international` (alphabetical order), `numeric` (numerical order), or `dateTime` (interpret values as dates or times and order them chronologically). In HyperCard, the `international` sort format had special behavior related to comparing diacriticals and whatnot, but in WyldCard its identical to the `text` format.  
+
+For example,
 
 ```
 sort cards dateTime by field "Timestamp"    -- Sort chronologically
@@ -32,7 +38,7 @@ sort the marked cards of this stack by the width of card button 2
 sort cards of background id 2 by the random of 2
 ```
 
-### Sorting the contents of a container
+## Sorting the contents of a container
 
 The contents of a HyperTalk container (or a chunk of a container) can be sorted using the command `sort <chunks> {of | in} <container> [<direction>] [<style>] [by <expression>]` where:
 
@@ -51,7 +57,7 @@ sort the lines of card field "Names" by the last word of each    -- sort names b
 sort the lines of card field "Names" by the middle word of each  -- or by middle name
 ```
 
-### Searching
+## Searching
 
 Use the `find` command to locate text anywhere in the stack or anywhere within a specified field. All searches are case insensitive.
 
