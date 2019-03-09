@@ -23,29 +23,29 @@ When navigating between cards or unlocking the screen, a visual effect can be ap
 
 Visual Effect                                                  | Name                  | Description
 ---------------------------------------------------------------|-----------------------|--------------------------
-![dissolve](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/DISSOLVE.gif)                       | `dissolve`            | Cross-dissolve from one card image to the next.
-![checkerboard](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/CHECKERBOARD.gif)               | `checkerboard`        | Destination card image appears in a 8x8 matrix.
-![venetian blinds](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/VENETIAN_BLINDS.gif)         | `venetian blinds`     | Destination appears in "louvered" horizontal stripes.
-![scroll left](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SCROLL_LEFT.gif)                 | `scroll left`         | Scroll from right to left.
-![scroll right](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SCROLL_RIGHT.gif)               | `scroll right`        | Scroll from left to right.
-![scroll up](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SCROLL_UP.gif)                     | `scroll up`           | Scroll from bottom to top.
-![scroll down](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SCROLL_DOWN.gif)                 | `scroll down`         | Scroll from top to bottom.
-![wipe left](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/WIPE_LEFT.gif)                     | `wipe left`           | Slides the resulting image over the source from right to left.
-![wipe right](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/WIPE_RIGHT.gif)                   | `wipe right`          | Slides the resulting image over the source from left to right.
-![wipe up](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/WIPE_UP.gif)                         | `wipe up`             | Slides the resulting image over the source from bottom to top.
-![wipe down](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/WIPE_DOWN.gif)                     | `wipe down`           | Slides the resulting image over the source from top to bottom.
-![zoom open](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/ZOOM_OUT.gif)                      | `zoom open`           | The resulting card image expands over the source in a rectangle aperture.
-![zoom close](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/ZOOM_IN.gif)                      | `zoom close`          | The resulting card collapses over the source in a rectangle aperture.
-![iris open](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/IRIS_OPEN.gif)                     | `iris open`           | The resulting card image expands over the source in a circular aperture.
-![iris close](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/IRIS_CLOSE.gif)                   | `iris close`          | The resulting card image collapses over the source in a circular aperture.
-![barn door open](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/BARN_DOOR_OPEN.gif)           | `barn door open`      | The source image is split horizontally and each side slides out left/right to expose the resulting image.
-![barn door close](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/BARN_DOOR_CLOSE.gif)         | `barn door close`     | The resulting image slides in the from the left/right obscuring the source image.
-![shrink to bottom](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SHRINK_TO_BOTTOM.gif)       | `shrink to bottom`    | The source image shrinks downward exposing the destination.
-![shrink to top](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SHRINK_TO_TOP.gif)             | `shrink to top`       | The source image shrinks upward exposing the destination.
-![shrink to center](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/SHRINK_TO_CENTER.gif)       | `shrink to center`    | The source image shrinks from the center of the screen exposing the destination.
-![stretch from bottom](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/STRETCH_FROM_BOTTOM.gif) | `stretch from bottom` | The destination image grows from the bottom obscuring the source underneath it.
-![stretch from top](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/STRETCH_FROM_TOP.gif)       | `stretch from top`    | The destination image grows from the top obscuring the source underneath it.
-![stretch from center](https://github.com/defano/wyldcard/raw/master/doc/images/vfx/STRETCH_FROM_CENTER.gif) | `stretch from center` | The destination image grows from the center of the screen obscuring the source underneath it.
+![dissolve](images/vfx/DISSOLVE.gif)                       | `dissolve`            | Cross-dissolve from one card image to the next.
+![checkerboard](images/vfx/CHECKERBOARD.gif)               | `checkerboard`        | Destination card image appears in a 8x8 matrix.
+![venetian blinds](images/vfx/VENETIAN_BLINDS.gif)         | `venetian blinds`     | Destination appears in "louvered" horizontal stripes.
+![scroll left](images/vfx/SCROLL_LEFT.gif)                 | `scroll left`         | Scroll from right to left.
+![scroll right](images/vfx/SCROLL_RIGHT.gif)               | `scroll right`        | Scroll from left to right.
+![scroll up](images/vfx/SCROLL_UP.gif)                     | `scroll up`           | Scroll from bottom to top.
+![scroll down](images/vfx/SCROLL_DOWN.gif)                 | `scroll down`         | Scroll from top to bottom.
+![wipe left](images/vfx/WIPE_LEFT.gif)                     | `wipe left`           | Slides the resulting image over the source from right to left.
+![wipe right](images/vfx/WIPE_RIGHT.gif)                   | `wipe right`          | Slides the resulting image over the source from left to right.
+![wipe up](images/vfx/WIPE_UP.gif)                         | `wipe up`             | Slides the resulting image over the source from bottom to top.
+![wipe down](images/vfx/WIPE_DOWN.gif)                     | `wipe down`           | Slides the resulting image over the source from top to bottom.
+![zoom open](images/vfx/ZOOM_OUT.gif)                      | `zoom open`           | The resulting card image expands over the source in a rectangle aperture.
+![zoom close](images/vfx/ZOOM_IN.gif)                      | `zoom close`          | The resulting card collapses over the source in a rectangle aperture.
+![iris open](images/vfx/IRIS_OPEN.gif)                     | `iris open`           | The resulting card image expands over the source in a circular aperture.
+![iris close](images/vfx/IRIS_CLOSE.gif)                   | `iris close`          | The resulting card image collapses over the source in a circular aperture.
+![barn door open](images/vfx/BARN_DOOR_OPEN.gif)           | `barn door open`      | The source image is split horizontally and each side slides out left/right to expose the resulting image.
+![barn door close](images/vfx/BARN_DOOR_CLOSE.gif)         | `barn door close`     | The resulting image slides in the from the left/right obscuring the source image.
+![shrink to bottom](images/vfx/SHRINK_TO_BOTTOM.gif)       | `shrink to bottom`    | The source image shrinks downward exposing the destination.
+![shrink to top](images/vfx/SHRINK_TO_TOP.gif)             | `shrink to top`       | The source image shrinks upward exposing the destination.
+![shrink to center](images/vfx/SHRINK_TO_CENTER.gif)       | `shrink to center`    | The source image shrinks from the center of the screen exposing the destination.
+![stretch from bottom](images/vfx/STRETCH_FROM_BOTTOM.gif) | `stretch from bottom` | The destination image grows from the bottom obscuring the source underneath it.
+![stretch from top](images/vfx/STRETCH_FROM_TOP.gif)       | `stretch from top`    | The destination image grows from the top obscuring the source underneath it.
+![stretch from center](images/vfx/STRETCH_FROM_CENTER.gif) | `stretch from center` | The destination image grows from the center of the screen obscuring the source underneath it.
 
 The syntax for specifying a visual effect is:
 
