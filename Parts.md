@@ -2,7 +2,7 @@ A _part_ is a scriptable user interface element.
 
 Buttons, fields, cards, backgrounds and the stack itself are parts. Menus and windows are also controllable via HyperTalk, but you cannot attach a script directly to them. See the section below for details about [controlling the menu bar](#menus).
 
-Every part maintains a set of _properties_ that describe its look-and-feel (like its size, location and style). Modifying a [part's properties](Properties.md) changes the way the part looks and behaves.
+Every part maintains a set of _properties_ that describe its look-and-feel (like its size, location and style). Modifying a [part's properties](wiki/Properties) changes the way the part looks and behaves.
 
 Parts may be addressed in HyperTalk by their name, number, or ID, and a part can refer to itself as `me`. You can refer to buttons and fields on other cards, other backgrounds, or even in other stacks, too. For example, `get the width of card button "Push Me" of card 3 of background id 2 of stack "Cool Stuff"`.
 
