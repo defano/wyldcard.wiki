@@ -6,7 +6,7 @@ Even though the behavior of a menu is scriptable, menus themselves do not "conta
 
 The list of menus appearing in the menu bar is retrievable via `the menus` function. For example, `if the menus contains "Edit" then delete menu "Edit"`
 
-### Referring to menus
+## Referring to menus
 
 A menu or menu item can be addressed by name (`"Edit" menu`, `"Undo" menuItem of menu "Edit"`) or by its position (`the third menu`, `menu 5`, `menuItem 6 of menu "Font"`). When referring to a menu, the resultant value is a line-separated list of menu items that appear in the menu (a single hyphen character, `-`, is used to denote a separator). When referring to a menu item, the value of the item is its name (i.e., `"Undo" menuItem of menu "Edit"` yields `Undo`).
 
@@ -18,7 +18,7 @@ put the second menu into editMenuItems    -- typically all the menu items in the
 answer the first menuItem of menu "Edit"  -- typically responds with 'Undo'
 ```
 
-### Creating menus and menu items
+## Creating menus and menu items
 
 New menus are added to the menu bar using the `create` command and removed using the `delete` command. For example, `create menu "My Custom Menu"` or `if the menus contains "My Custom Menu" then delete menu "My Custom Menu"`. When creating a new menu, it will be added to the end of the menu bar (rightmost position).
 
@@ -28,7 +28,7 @@ The value of each menu is treated as a list. You can add, delete, or modify menu
 
 Use the `reset menuBar` command to eliminate any changes you've made to the menu bar and restore the default WyldCard menus and menu items.
 
-### Responding to selections in the menu bar
+## Responding to selections in the menu bar
 
 Menus created by script have no default behavior assigned to them. However, when the user chooses a menu from the menu bar, the `doMenu` message is sent to the current card. A handler placed in the script of the card, background or stack can intercept this message and provide custom behavior. (Note that `popup`-styled buttons do not send the `doMenu` message; only menus in the menu bar send this message).
 
@@ -47,7 +47,7 @@ end doMenu
 
 By invoking `pass doMenu` we're letting WyldCard respond to these menu selections. In the case where the user chooses "Background" and does not click "OK" in the dialog box, we are not passing `doMenu` and thereby "trapping" the menu selection and preventing WyldCard from acting upon it.
 
-### Special considerations
+## Special considerations
 
 Menus in WyldCard differ from Apple's HyperCard in a few ways:
 
