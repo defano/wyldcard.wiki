@@ -1,4 +1,4 @@
-[Message Passing](#message-passing-order) | [Parameters](#message-parameters) | [Functions](#function-handlers) | [Messages Sent by WyldCard](#messages-automatically-sent-by-wyldcard) | [Multithreading](#multithreading-in-wyldcard)
+[Parameters](#message-parameters) | [Passing Order](#message-passing-order) | [Sent by WyldCard](#messages-automatically-sent-by-wyldcard) | [Concurrency](#multithreading-in-wyldcard)
 
 A HyperTalk script is a set of _message handlers_ and _function handlers_ that describe how the part reacts when WyldCard sends a message to it. A message handler traps incoming messages. A function handler is a subroutine that can be invoked by a message handler to compute and return a value.
 
@@ -16,6 +16,24 @@ end mouseUp
 The result of this code is an infinite loop: After displaying the "hello world" greeting, the button sends itself the `mouseUp` message, which causes the handler to execute again. Press `command-period` (or `control-period`) to abort a runaway script.
 
 To send a message to different part, use the `send` command. For example, `send "mouseUp" to background button 1`.
+
+## Message parameters
+
+Every message has a name (like `mouseUp`) that identifies which handler should handle it. Messages may also contain arguments.
+
+For example, we could define a message called `greet` whose argument defines the name of the person to greet. We'd invoke this message as `greet "Bill"` or `send "greet Bill"`.
+
+Then, a handler to handle this message would be written like:
+
+```
+on greet thePerson
+  answer "Hi " & thePerson
+end greet
+```
+
+HyperTalk does not require that the number of message arguments match the number of parameters defined by the handler. If a handler defines more parameters than actual arguments provided with the message, the unspecified parameters are bound to `empty` (`""`). In the previous example, `send greet` is equivalent to `send greet ""`. Both cause the `greet` handler to execute with `thePerson` bound to the empty string.
+
+HyperTalk does not differentiate between handlers that handle the same message but which accept a different number of arguments (known as [overloading](https://en.wikipedia.org/wiki/Function_overloading)). When a script defines two handlers for the same message, only the first handler lexically appearing in the script will ever be used handle the message (subsequent handlers are effectively unreachable).
 
 ## Message passing order
 
@@ -49,67 +67,6 @@ on create
   answer "Are you sure you want to create a menu?" with "Yes" or "No"
   if it is "Yes" then pass create
 end create
-```
-
-## Message parameters
-
-Every message has a name (like `mouseUp`) that identifies which handler should handle it. Messages may also contain arguments.
-
-For example, we could define a message called `greet` whose argument defines the name of the person to greet. We'd invoke this message as `greet "Bill"` or `send "greet Bill"`.
-
-Then, a handler to handle this message would be written like:
-
-```
-on greet thePerson
-  answer "Hi " & thePerson
-end greet
-```
-
-HyperTalk does not require that the number of message arguments match the number of parameters defined by the handler. If a handler defines more parameters than actual arguments provided with the message, the unspecified parameters are bound to `empty` (`""`). In the previous example, `send greet` is equivalent to `send greet ""`. Both cause the `greet` handler to execute with `thePerson` bound to the empty string.
-
-HyperTalk does not differentiate between handlers that handle the same message but which accept a different number of arguments (known as [overloading](https://en.wikipedia.org/wiki/Function_overloading)). When a script defines two handlers for the same message, only the first handler lexically appearing in the script will ever be used handle the message (subsequent handlers are effectively unreachable).
-
-## Function handlers
-
-A function handler is a subroutine scripted by the user that performs some action and optionally returns a value. More accurately, all user-defined functions return a value, but those which do not explicitly call `return` implicitly return `empty`.
-
-Note that user-defined function handlers may not...
-
-* Be invoked using the `[the] <function> of ...` syntax (like you'd use with a built-in HyperTalk function)
-* Have the same name as another function in the same script, or the same name as a HyperTalk keyword. HyperTalk does not support function overloading (two functions with the same name but having different parameters).
-* Be nested inside of other functions or handlers
-
-If a function handler is not defined in the same script in which it is invoked, the message passing order is used to locate the function handler. Thus, if a card button attempts to invoke `myFunction()` and the button's script does not define `function myFunction` then the card's script is searched, then the background's, then the stack's. However, unlike message handlers, invoking a function for which no function handler exists results in a syntax error.
-
-The syntax for defining a function handler is:
-
-```
-function <functionName> [<arg1> [, <arg2>] ... [, <argN>]]]
-  <statementList>
-  [return <expression>]
-end <functionName>
-```
-
-When calling a user-defined function, use the syntax `<functionName>(<arg1>, <arg2>, ...)`. The number of arguments passed to the function must match the number declared in the handler.
-
-Consider this recursive function for generating the Fibonacci sequence:
-
-```
-on mouseUp
-  answer fibonacci(empty, 0, 1, 200)
-end mouseUp
-
-function fibonacci sequence, lastValue, thisValue, maxValue
-  if sequence is empty then put "0" into sequence
-  put thisValue + lastValue after the last item of sequence
-
-  if thisValue + lastValue <= maxValue then
-    return fibonacci(sequence, thisValue, thisValue + lastValue, maxValue)
-  else
-    return sequence
-  end if
-
-end fibonacci
 ```
 
 ## Messages automatically sent by WyldCard
