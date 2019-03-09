@@ -1,3 +1,5 @@
+[Built-in Functions](#built-in-functions) | [Function Handlers](#function-handlers)
+
 A _function_ directs HyperTalk to perform a task that produces some value. Therefore, functions can appear as a term in an expression. For example, `3 / the average of "1, 2, 3"` is a legal expression.
 
 WyldCard provides a suite of built-in functions plus the ability to script new ones.
@@ -85,3 +87,46 @@ Function        | Description
 `value`         | Evaluates the given factor as a HyperTalk expression and returns the result. Example: `the value of ("3" & "*4")` yields `12`.
 `voices`        | Returns a list of installed voices. This function is unique to WyldCard and does not exist in HyperCard.
 `windows`       | Accepts no arguments and returns a return-delimited list containing the name of every window in alphabetical order (note that HyperCard returns this list in Z-order; WyldCard guarantees no ordering).
+
+## Function handlers
+
+A function handler is a subroutine scripted by the user that performs some action and optionally returns a value. More accurately, all user-defined functions return a value, but those which do not explicitly call `return` implicitly return `empty`.
+
+Note that user-defined function handlers may not...
+
+* Be invoked using the `[the] <function> of ...` syntax (like you'd use with a built-in HyperTalk function)
+* Have the same name as another function in the same script, or the same name as a HyperTalk keyword. HyperTalk does not support function overloading (two functions with the same name but having different parameters).
+* Be nested inside of other functions or handlers
+
+If a function handler is not defined in the same script in which it is invoked, the message passing order is used to locate the function handler. Thus, if a card button attempts to invoke `myFunction()` and the button's script does not define `function myFunction` then the card's script is searched, then the background's, then the stack's. However, unlike message handlers, invoking a function for which no function handler exists results in a syntax error.
+
+The syntax for defining a function handler is:
+
+```
+function <functionName> [<arg1> [, <arg2>] ... [, <argN>]]]
+  <statementList>
+  [return <expression>]
+end <functionName>
+```
+
+When calling a user-defined function, use the syntax `<functionName>(<arg1>, <arg2>, ...)`. The number of arguments passed to the function must match the number declared in the handler.
+
+Consider this recursive function for generating the Fibonacci sequence:
+
+```
+on mouseUp
+  answer fibonacci(empty, 0, 1, 200)
+end mouseUp
+
+function fibonacci sequence, lastValue, thisValue, maxValue
+  if sequence is empty then put "0" into sequence
+  put thisValue + lastValue after the last item of sequence
+
+  if thisValue + lastValue <= maxValue then
+    return fibonacci(sequence, thisValue, thisValue + lastValue, maxValue)
+  else
+    return sequence
+  end if
+
+end fibonacci
+```
