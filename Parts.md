@@ -1,3 +1,5 @@
+[IDs](#part-ids) | [Numbers](#part-numbers) | [Names](#part-names)
+
 A _part_ is a scriptable user interface element.
 
 Buttons, fields, cards, backgrounds and the stack itself are parts. Menus and windows are also controllable via HyperTalk, but you cannot attach a script directly to them. See the section below for details about [controlling the menu bar](#menus).
