@@ -39,7 +39,7 @@ Command	         | Description
 `find`           | Finds text in the stack or in a given field. Several forms of the command, see the "Searching & Sorting" section. For example, `find chars "blah" of marked cards`.
 `get`            | Get the value of a part's property and places it into the implicit variable it; `get the visible of button id 0`
 `go`             | Transitions to a new card; `go to card 1` or `go next` or `go to the last card`
-`hide`           | Makes the menu bar, a part, image layer, or window title bar invisible. Syntax is `hide <part-factor>`, `hide {card / background} picture`, `hide picture of {<card-factor> / <bkgnd-factor>}`, `hide titleBar`, or `hide menuBar`. For example `hide button id 0`, `hide picture of the last bg`, or `hide card picture`.
+`hide`           | Makes the menu bar, a part, image layer, or window title bar invisible. Syntax is `hide <part-factor>`, `hide {card / background} picture`, `hide picture of {<card-factor> / <bkgnd-factor>}`, `hide titleBar`, or `hide menuBar`. For example `hide button id 0`, `hide picture of the last bg`, or `hide card picture`. Note that hiding the menu bar on Mac OS X themed systems has no effect.
 `import paint`   | Pastes the graphics from a given file onto the current card's canvas (making the imported graphic the active selection). For example, `import paint from file "Card Image.png"`.
 `keyDown`        | Equivalent to pressing the key (or keys) on the keyboard.
 `lock screen`    | "Locks" the screen until WyldCard is idle or the screen is unlocked explicitly via the `unlock screen` command.
