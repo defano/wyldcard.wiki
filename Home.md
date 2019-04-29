@@ -1,8 +1,16 @@
-![Hero](images/hero.png)   
+Apple called HyperCard "programming for the rest of us." Steve Wozniak called it ["the best program ever written"](https://www.macworld.com/article/1018126/woz.html).
 
-## First, a quick refresher
+Released in 1987 and included in the box with every Macintosh sold during the late 1980's and '90s. HyperCard was a software [Erector Set](https://en.wikipedia.org/wiki/Erector_Set): part programming language, part paint program, part database. With HyperCard, you could draw a user interface with [MacPaint](https://en.wikipedia.org/wiki/MacPaint)-like tools, then apply scripts and behaviors to it with an expressive syntax that mimicked natural English.
+
+Need more? [Watch an interview of HyperCard's creators](https://www.youtube.com/watch?v=BeMRoYDc2z8) Bill Atkinson and Dan Winkler on The Computer Chronicles, circa 1987.
+
+## The basics
+
+WyldCard is a clone of Apple's HyperCard, written in Java, utilizing the Swing framework for UI components and the Antlr parser generator for HyperTalk language recognition.
 
 WyldCard lets users create and interact with a document called a _stack_. Like a deck of PowerPoint slides, a stack represents a navigable list of _cards_ containing graphics and interactive user interface elements like buttons and text fields. Each card is comprised of two layers of content: a _background_, which can be shared between cards, and a _foreground_ that overlays the background and which is unique to each card.
+
+## HyperTalk scripting
 
 HyperCard's native programming language is called _HyperTalk_, and programs written in this language are known as _scripts_. Scripts describe the action that should be taken when a user interacts with a user interface element in the stack, called a _part_. A script might describe what should happen when a user clicks a button, chooses an item from a menu, or simply moves the mouse across the surface of the card.
 
